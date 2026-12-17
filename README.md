@@ -14,4 +14,6 @@ class Solution:
 ```
 
 abs(v)与v的绝对值相等
+
+
 s.lower()# type s : str  将大写字母转小写
